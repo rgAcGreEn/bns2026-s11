@@ -85,6 +85,7 @@ def presence_renard(k, habitat, habitats):
     for habitat in habitats:
         distance = habitat[0]
         caracteristiques = habitat[1]
-        if distance['presence_renard']:
+        if caracteristiques['presence_renard']:
             n_renards += 1
     return n_renards > k/2
+
