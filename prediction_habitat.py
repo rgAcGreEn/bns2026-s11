@@ -36,6 +36,16 @@ def distance_d_un_habitat(habitat, habitats):
         liste_distances.append((d, h))
     return liste_distances
 
+def test_distance_d_un_habitat():
+    resultat = [
+        (7.211102550927978, {'vegetation': 9, 'proximite_eau': 6, 'densite_urbaine': 0, 'disponibilite_proies': 4, 'presence_renard': True}),
+        (8.660254037844387, {'vegetation': 10, 'proximite_eau': 5, 'densite_urbaine': 9, 'disponibilite_proies': 10, 'presence_renard': False}),
+        (5.196152422706632, {'vegetation': 8, 'proximite_eau': 5, 'densite_urbaine': 1, 'disponibilite_proies': 6, 'presence_renard': False})
+    ]
+    assert distance_d_un_habitat(nouveau, zones_connues)[:3] == resultat
+
+test_distance_d_un_habitat()
+    
 def premiere_composante(c):
     '''Fonction utilitaire renvoyant la première composante d'un tuple'''
     return c[0]
