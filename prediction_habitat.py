@@ -14,8 +14,12 @@ def distance(habitat_1, habitat_2):
     sortie : 
         - float : distance euclidienne entre habitat_1 et habitat_2.
     '''
-    pass  # à remplacer par votre code
-
+    somme = 0
+    somme += (habitat_1['vegetation'] - habitat_2['vegetation'])**2
+    somme += (habitat_1['proximite_eau'] - habitat_2['proximite_eau'])**2
+    somme += (habitat_1['densite_urbaine'] - habitat_2['densite_urbaine'])**2
+    somme += (habitat_1['disponibilite_proies'] - habitat_2['disponibilite_proies'])**2
+    return sqrt(somme)
 
 def distance_d_un_habitat(habitat, habitats):
     '''
