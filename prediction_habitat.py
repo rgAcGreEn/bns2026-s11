@@ -26,8 +26,11 @@ def distance_d_un_habitat(habitat, habitats):
     sortie : 
         - list[tuple] : liste de tuples (distance, habitat) où distance est la distance entre habitat et chaque habitat de la liste.
     '''
-    pass  # à remplacer par votre code
-
+    liste_distances = []
+    for h in habitats:
+        d = distance(habitat, h)
+        liste_distances.append((d, h))
+    return liste_distances
 
 def premiere_composante(c):
     '''Fonction utilitaire renvoyant la première composante d'un tuple'''
